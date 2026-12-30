@@ -1,3 +1,14 @@
 *.class
 .vscode/
 *.log
+# Ignore everything
+*
+
+# Allow all folders
+!*/
+
+# Allow Java files
+!*.java
+
+# Allow gitignore itself
+!.gitignore
