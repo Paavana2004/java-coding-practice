@@ -1,14 +1,46 @@
+# Java compiled files
 *.class
+
+# Build folders
+target/
+build/
+out/
+bin/
+
+# IDE configuration
 .vscode/
+.idea/
+*.iml
+
+# Log files
 *.log
-# Ignore everything
-*
 
-# Allow all folders
-!*/
+# Node.js dependencies
+node_modules/
 
-# Allow Java files
-!*.java
+# Python temporary files
+__pycache__/
+*.pyc
+venv/
+.venv/
 
-# Allow gitignore itself
-!.gitignore
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.pem
+*.key
+
+# Database files
+*.db
+*.mdf
+*.ldf
+*.sqlite
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db
+s
